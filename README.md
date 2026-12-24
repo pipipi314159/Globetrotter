@@ -14,6 +14,7 @@ FFXIV Dalamud 插件 **Globetrotter** 的台服（繁中）移植版，自動顯
 - 滑鼠懸停在已解讀的藏寶圖上時自動開地圖（Show on hover，預設開啟）
 - 打開藏寶圖時改為直接開地圖，取代原本的藏寶圖視窗（Show on open）
 - `/pglobetrotter`：開啟設定
+- 搭配參考：[繁中藏寶圖查詢](https://cycleapple.github.io/xiv-tc-treasure-finder/)（cycleapple 製作，可查各等級藏寶圖的寶藏座標與規劃路線）
 
 ## 程式修改
 
